@@ -1,0 +1,6 @@
+{
+  "name": "AutoGestão SaaS",
+  "description": "Plataforma completa de gestão para revendas de veículos, motos e caminhões, com ERP, CRM, Financeiro e Portal do Cliente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
